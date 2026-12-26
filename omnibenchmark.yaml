@@ -1,0 +1,15 @@
+# OmniBenchmark Module Configuration
+
+entrypoints:
+  diff: diff.R                 # DIFF: scrapper::scoreMarkers per group
+  clust-pairs: clust_pairs.R   # CLUST_X gather: ARI between clusterings across NORM / seed
+
+templates:
+  repo: https://github.com/omni-scrna/boilerplate
+  ref: api-0.8.0
+  lang: r
+
+benchmarks:
+  - name: compositon-norm
+    repo: https://github.com/omni-scrna/compositon-norm-plan
+    plan: benchmark.yaml
